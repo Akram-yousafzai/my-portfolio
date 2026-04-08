@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akram Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <style>
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Muhammad Akram Khan</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="text-center p-5 bg-light">
+  <img src="akrampic.jpg" alt="Profile" class="profile-img mb-3">
+  <h1 class="display-4">Hi, I'm Akram Khan 👋</h1>
+  <h4 class="text-primary"><span id="typing"></span></h4>
+ <a href="cv/akram_cv.pdf" class="btn btn-primary mt-2" download>
+    Download CV
+  </a>
+</section>
+
+<!-- About -->
+<section class="container my-5">
+  <h2>About Me</h2>
+  <p>
+    I am Muhammad Akram Khan, a full-stack developer specializing in Laravel, Vue.js, and React.js. I build scalable applications with clean architecture and modern UI.
+  </p>
+</section>
+
+<!-- Skills -->
+<section class="container my-5">
+  <h2>Skills</h2>
+  <ul>
+    <li>Laravel & PHP Development</li>
+    <li>Vue.js & React.js Frontend Development</li>
+    <li>REST API Development & Integration</li>
+    <li>MySQL Database Design</li>
+    <li>Git & Version Control</li>
+  </ul>
+</section>
+
+<!-- Experience -->
+<section class="container my-5">
+  <h2>Experience</h2>
+  <ul>
+    <li>Developed full-stack web applications using Laravel and React.js</li>
+    <li>Built RESTful APIs and integrated third-party services</li>
+    <li>Designed responsive UI using Vue.js and Bootstrap</li>
+    <li>Optimized database queries and improved performance</li>
+  </ul>
+</section>
+
+<!-- Projects -->
+<section class="container my-5">
+  <h2>Projects & Work Experience</h2>
+  <div class="row">
+    
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">Saburaq.com</h5>
+          <p class="card-text">
+            Laravel & Vue.js logistics platform. Integrated multiple courier APIs (SMSA, Aramex, J&T, iMile, Omnic) with real-time tracking and warehouse automation.
+          </p>
+          <small>Company: Waseem Riyadh Al Saadi Trading EST</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">vld.3ajI.com</h5>
+          <p class="card-text">
+            Driver management & delivery tracking app with Google Maps API. Features: route optimization, real-time GPS, and trip management dashboards.
+          </p>
+          <small>Company: Waseem Riyadh Al Saadi Trading EST</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+
+        <div class="card-body">
+          <h5 class="card-title">ECTurbo.com</h5>
+          <p class="card-text">
+            Multi-vendor courier platform with Laravel & Vue.js. Features: multi-role dashboards, payments, shipment analytics, and affiliate program.
+          </p>
+          <small>Company: Waseem Riyadh Al Saadi Trading EST</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">Projectohub.com</h5>
+          <p class="card-text">
+            Task & project management platform like Jira. Includes Kanban boards, Scrum workflow, role-based dashboards, and time-tracking features.
+          </p>
+          <small>Company: Pkteam</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">Badge Buddies</h5>
+          <p class="card-text">
+            Laravel-based badge design & management system with PDF/QR generation, customizable templates, and role-based access for employees.
+          </p>
+          <small>Company: Pkteam</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5 class="card-title">SMS Manager</h5>
+          <p class="card-text">
+            Bulk SMS/MMS campaign system with Twilio API, scheduled sending, real-time analytics, and queue-based background processing.
+          </p>
+          <small>Company: Pkteam</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="container my-5 text-center">
+  <h2>Contact</h2>
+  <a href="#" class="btn btn-dark m-1">GitHub</a>
+  <a href="#" class="btn btn-primary m-1">LinkedIn</a>
+  <a href="makramkhan005@gmail.com" class="btn btn-success m-1">Email</a>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+  <p>© 2026 Muhammad Akram Khan. All rights reserved.</p>
+</footer>
+
+<script>
+  var typed = new Typed("#typing", {
+    strings: ["Full-Stack Developer | Laravel | Vue.js | React.js"],
+    typeSpeed: 50,
+    backSpeed: 30,
+    loop: true
+  });
+</script>
+
+</body>
+</html>
